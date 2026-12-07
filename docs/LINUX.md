@@ -5,15 +5,15 @@ Installation
 
 Für Fedora und GamerZ OS gibt es ein natives RPM-Paket für x86_64. Im
 AppStore das Repository „ZUMBYTE-AppSolution/zumbyte-remote-release“ und
-Alpha 11 wählen, dann die Datei mit „linux-x86_64.rpm“ installieren.
+Alpha 12 wählen, dann die Datei mit „linux-x86_64.rpm“ installieren.
 Bei Bedarf zuerst die GitHub-Quelle im AppStore aktualisieren.
 Abhängigkeiten und Menüeintrag richtet die Paketverwaltung ein.
 Alternativ im Downloadordner:
 
-    sudo dnf install ./ZumbyteRemote-Setup-0.3.0-alpha.11-linux-x86_64.rpm
+    sudo dnf install ./ZumbyteRemote-Setup-0.3.0-alpha.12-linux-x86_64.rpm
 
-Alpha 11 verbessert den Verbindungsaufbau bei mehreren Netzwerkadaptern,
-etwa mit virtuellen Maschinen. Bitte beide Computer aktualisieren. Der
+zRemote berücksichtigt zusätzliche Netzwerkadapter, zum Beispiel die
+von virtuellen Maschinen. Bitte beide Computer aktualisieren. Der
 Systemdienst unterstützt die direkte Bildschirmaufnahme auf GamerZ OS und
 kompatiblen Wayland-Desktops.
 
@@ -41,8 +41,8 @@ Grafiktreiber können die verfügbaren Fernsteuerungsfunktionen beeinflussen.
 Lade den .run-Installer herunter, erlaube in seinen Dateieigenschaften das
 Ausführen und starte ihn. Alternativ im Downloadordner, für x64:
 
-    chmod +x ./ZumbyteRemote-Setup-0.3.0-alpha.11-linux-x64.run
-    ./ZumbyteRemote-Setup-0.3.0-alpha.11-linux-x64.run
+    chmod +x ./ZumbyteRemote-Setup-0.3.0-alpha.12-linux-x64.run
+    ./ZumbyteRemote-Setup-0.3.0-alpha.12-linux-x64.run
 
 Für ARM64 die Datei mit „linux-arm64.run“ verwenden. Bitte ohne sudo starten.
 Der Assistent installiert zRemote für dein Benutzerkonto und legt einen

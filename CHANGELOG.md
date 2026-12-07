@@ -1,5 +1,14 @@
 # Änderungen
 
+## 0.3.0-alpha.12 · 7. Dezember 2026
+
+- Clientfenster bei laufender Hintergrund-App wieder öffnen; Dienstfehler blockieren die Oberfläche nicht mehr.
+- Mobile Websteuerung mit Touchpad, direktem Antippen, Tastatur, Scrollen und Zoom.
+- Texte mit Umlauten und anderen Sprachen direkt eingeben, ohne die Zwischenablage zu verändern.
+- Keine Auflösungswechsel beim Einblenden der Handytastatur.
+
+[Downloads und Hinweise](https://github.com/ZUMBYTE-AppSolution/zumbyte-remote-release/releases/tag/v0.3.0-alpha.12) · [Mobile Bedienung](docs/MOBILE.md)
+
 ## zRemote 0.3.0-alpha.11
 
 - Direkte Verbindungen berücksichtigen mehrere lokale Netzwerkadapter. Bitte beide Computer aktualisieren.
